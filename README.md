@@ -4,6 +4,12 @@
 
 PhishLens analyzes submitted URLs and identifies potentially suspicious characteristics using a weighted rule-based detection system. It assigns a risk score, categorizes the URL, and explains which indicators were detected.
 
+## 🚀 Live Demo
+
+**Try PhishLens:** https://phishlens-hqu8.onrender.com
+
+The application is deployed on Render and supports desktop and mobile browsers.
+
 ## Features
 
 - **URL Validation & Normalization** – Validates URL structure, supports HTTP and HTTPS, and normalizes URLs without an explicitly provided scheme.
@@ -88,7 +94,7 @@ PhishLens/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/rohann-max/PhishLens.git
 cd PhishLens
 ```
 
