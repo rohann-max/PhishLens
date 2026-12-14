@@ -1,3 +1,7 @@
-fastapi 
-uvicorn
-tldextract 
+
+fastapi==0.165.0
+uvicorn==0.55.0
+tldextract==5.4.0
+
+# Testing dependency
+httpx==0.29.0
